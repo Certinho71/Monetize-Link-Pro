@@ -1,0 +1,7 @@
+echo "# Monetize-Link-Pro" >> README.md 
+git init 
+git add README.md 
+git commit -m "Commit inicial - Flask Pix Monetizacao completo" 
+git branch -M main 
+git remote add origin git@github.com:Certinho71/flask-pix-monetizacao.git
+ git push -u origin main
